@@ -1,4 +1,14 @@
 .idea/
 .ipynb_checkpoints/
 __pycache__/
-.vscode/
+.vscode/*.npy
+*.keras
+*.png
+__pycache__/
+.DS_Store
+*.npy
+p049780_ecg_art*.csv
+p049780_ecg_only_pred.csv
+make_ecg_csv.*
+run_abp_demo.py(0).py
+make_ecg_csv.py(0).py

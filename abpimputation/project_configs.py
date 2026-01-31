@@ -72,14 +72,13 @@ shift_window_size = 3200
 
 # column name mapping for waveforms
 signal_column_names = {
-    "II": "ekg", 
-    "PLETH": "ppg", 
-    "sp02": "ppg", 
-    "ABP": "art", 
+    "ekg": "ekg",
+    "ppg": "ppg",
+    "art": "art",
 }
 # column names for non-invasive blood pressure measurements
 # should be in the order: systolic, diastolic, mean
-nibp_column_names = ["pseudo_NIBP_sys_5min", "pseudo_NIBP_dias_5min", "pseudo_NIBP_mean_5min"]
+nibp_column_names = []
 
 # order of signals in .npy files
 ecg_col = 0
